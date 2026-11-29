@@ -3,8 +3,8 @@
 	"credit": "Ottonien.com",
 	"texture_size": [32, 32],
 	"textures": {
-		"1": "ottonien:item/model/drachii_schild",
-		"particle": "ottonien:item/model/drachii_schild"
+		"1": "ottonien:item/model/schild_des_draken",
+		"particle": "ottonien:item/model/schild_des_draken"
 	},
 	"elements": [
 		{
@@ -178,29 +178,29 @@
 	],
 	"display": {
 		"thirdperson_righthand": {
-			"rotation": [0, 0, -90],
-			"translation": [10.25, -2.5, 2.75]
+			"rotation": [-34, -10, -16],
+			"translation": [3, 5.5, -5.75]
 		},
 		"thirdperson_lefthand": {
-			"rotation": [0, 0, -90],
-			"translation": [10.25, -2.5, 2.75]
+			"rotation": [-56, -7, -58],
+			"translation": [10.75, 4, -0.75]
 		},
 		"firstperson_righthand": {
 			"rotation": [-90, -3, 2],
-			"translation": [-4, 2, -1.75],
+			"translation": [-7, 4, -0.75],
 			"scale": [0.75, 0.75, 0.75]
 		},
 		"firstperson_lefthand": {
 			"rotation": [-90, -3, 2],
-			"translation": [-4, 2, -1.75],
+			"translation": [-7, 4, -0.75],
 			"scale": [0.75, 0.75, 0.75]
 		},
 		"ground": {
 			"translation": [0, 6.75, 0]
 		},
 		"gui": {
-			"rotation": [90, -180, -35],
-			"translation": [-4, 0, 0]
+			"rotation": [90, -180, -90],
+			"translation": [-8, 0, 0]
 		},
 		"fixed": {
 			"rotation": [-90, 0, 0],
