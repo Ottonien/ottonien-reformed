@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "ottonien:testdecke"
+      }
+    ],
+    "horse_body": [
+      {
+        "texture": "ottonien:testdecke"
+      }
+    ]
+  }
+}
