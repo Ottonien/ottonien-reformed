@@ -69,7 +69,7 @@
       },
       {
          "type":"bitmap",
-         "file":"custom_ui/tictactoe.png",
+         "file":"custom_ui/kleine_muehle.png",
          "ascent":43,
          "height":256,
          "chars":[
@@ -78,7 +78,7 @@
       },
       {
          "type":"bitmap",
-         "file":"custom_ui/tictactoe_zuschauer.png",
+         "file":"custom_ui/kleine_muehle_zuschauer.png",
          "ascent":43,
          "height":256,
          "chars":[
