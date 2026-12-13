@@ -69,6 +69,24 @@
       },
       {
          "type":"bitmap",
+         "file":"custom_ui/tictactoe.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            ""
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/tictactoe_zuschauer.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            ""
+         ]
+      },
+      {
+         "type":"bitmap",
          "file":"custom_ui/quest_lesen_lernen/lesen_lernen_1.png",
          "ascent":43,
          "height":256,
