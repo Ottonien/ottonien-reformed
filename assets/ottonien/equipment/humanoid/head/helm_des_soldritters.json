@@ -1,0 +1,9 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "ottonien:head/helm_des_soldritters"
+      }
+    ]
+  }
+}
