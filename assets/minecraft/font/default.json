@@ -337,6 +337,30 @@
          "chars":[
             "伝"
          ]
+      },
+      {
+         "type":"space",
+         "advances":{
+            "":-8
+         }
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/schach.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            ""
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/spieltisch.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            ""
+         ]
       }
    ]
 }
