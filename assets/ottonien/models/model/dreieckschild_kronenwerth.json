@@ -3,7 +3,7 @@
 	"credit": "Ottonien.com",
 	"texture_size": [32, 32],
 	"textures": {
-		"3": "ottonien:item/model/dreieckschild_rabenwacht"
+		"3": "ottonien:item/model/dreieckschild_kronenwerth"
 	},
 	"elements": [
 		{

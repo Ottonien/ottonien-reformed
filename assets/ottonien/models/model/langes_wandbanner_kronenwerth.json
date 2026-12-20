@@ -3,8 +3,8 @@
 	"credit": "© Ottonien.com",
 	"texture_size": [64, 64],
 	"textures": {
-		"0": "ottonien:item/model/langes_wandbanner_rabenwacht",
-		"particle": "ottonien:item/model/langes_wandbanner_rabenwacht"
+		"0": "ottonien:item/model/langes_wandbanner_kronenwerth",
+		"particle": "ottonien:item/model/langes_wandbanner_kronenwerth"
 	},
 	"elements": [
 		{
