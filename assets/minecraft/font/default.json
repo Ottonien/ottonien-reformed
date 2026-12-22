@@ -319,6 +319,60 @@
          "chars":[
             "伝"
          ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/ruestbank_helme.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "仰"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/ruestbank_harnische.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "仱"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/ruestbank_beinlinge.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "仲"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/ruestbank_stiefel.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "仳"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/ruestbank_schilde.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "仴"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/ruestbank_reparatur.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "仵"
+         ]
       }
    ]
 }
