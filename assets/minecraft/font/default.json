@@ -565,11 +565,20 @@
       },
       {
          "type":"bitmap",
-         "file":"custom_ui/crafting/zeugtisch_reparatur.png",
+         "file":"custom_ui/crafting/zeugtisch_sonstiges.png",
          "ascent":43,
          "height":256,
          "chars":[
             "伜"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/zeugtisch_reparatur.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "伞"
          ]
       }
    ]
