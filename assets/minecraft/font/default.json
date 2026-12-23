@@ -517,6 +517,24 @@
          "chars":[
             "伖"
          ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/schreibstube_pergament.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "众"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/schreibstube_inschriften.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "优"
+         ]
       }
    ]
 }
