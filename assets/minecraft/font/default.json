@@ -400,6 +400,42 @@
          "chars":[
             "仹"
          ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/amboss_klingenwaffen.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "仺"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/amboss_stumpfe_waffen.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "任"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/amboss_stangenwaffen.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "仼"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/amboss_reparatur.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "份"
+         ]
       }
    ]
 }
