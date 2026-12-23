@@ -373,6 +373,33 @@
          "chars":[
             "仵"
          ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/bognertisch_boegen.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "价"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/bognertisch_pfeile.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "仸"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/bognertisch_reparatur.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "仹"
+         ]
       }
    ]
 }
