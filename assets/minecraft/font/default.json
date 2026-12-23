@@ -481,6 +481,42 @@
          "chars":[
             "伒"
          ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/laboratorium_bandagen.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "伓"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/laboratorium_heilmittel.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "伔"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/laboratorium_traenke.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "伕"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/laboratorium_alchemie.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "伖"
+         ]
       }
    ]
 }
