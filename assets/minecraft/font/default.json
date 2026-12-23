@@ -436,6 +436,51 @@
          "chars":[
             "份"
          ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/kochstelle_suppen.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "仾"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/kochstelle_gerichte.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "仿"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/kochstelle_gebaeck.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "伐"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/kochstelle_sonstiges.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "休"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/kochstelle_verarbeiten.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "伒"
+         ]
       }
    ]
 }
