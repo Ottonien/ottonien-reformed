@@ -535,6 +535,42 @@
          "chars":[
             "优"
          ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/zeugtisch_stielwerkzeug.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "伙"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/zeugtisch_angeln.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "会"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/zeugtisch_gefaesse.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "伛"
+         ]
+      },
+      {
+         "type":"bitmap",
+         "file":"custom_ui/crafting/zeugtisch_reparatur.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "伜"
+         ]
       }
    ]
 }
