@@ -73,7 +73,7 @@
          "ascent":43,
          "height":256,
          "chars":[
-            ""
+            "佥"
          ]
       },
       {
@@ -82,14 +82,8 @@
          "ascent":43,
          "height":256,
          "chars":[
-            ""
+            "佦"
          ]
-      },
-      {
-         "type":"space",
-         "advances":{
-            "":-8
-         }
       },
       {
          "type":"bitmap",
@@ -97,7 +91,7 @@
          "ascent":43,
          "height":256,
          "chars":[
-            ""
+            "佧"
          ]
       },
       {
@@ -106,7 +100,7 @@
          "ascent":43,
          "height":256,
          "chars":[
-            ""
+            "佨"
          ]
       },
       {
