@@ -475,6 +475,15 @@
       },
       {
          "type":"bitmap",
+         "file":"custom_ui/crafting/kochstelle_tutorial.png",
+         "ascent":43,
+         "height":256,
+         "chars":[
+            "传"
+         ]
+      },
+      {
+         "type":"bitmap",
          "file":"custom_ui/crafting/kochstelle_suppen.png",
          "ascent":43,
          "height":256,
